@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DOM Lession Week 4</title>
+</head>
+<body>
+    <input type="text" placeholder="First Number" id="firstnum"><br></br>
+    <input type="text" placeholder="Second Number" id="secondnum"><br></br>
+    <button onclick="calculateSum()">Calculate</button><br></br>
+    <div id="finalsum"></div>
+</body>
+<script>
+    function calculateSum(){
+        const firstnum = document.getElementById("firstnum").value;
+        const secondnum = document.getElementById("secondnum").value;
+        const sum = parseFloat(firstnum) + parseFloat(secondnum);
+        document.getElementById("finalsum").innerHTML = "The sum is: " + sum;
+        document.getElementById("firstnum").value = "";
+        document.getElementById("secondnum").value = "";
+    }
+</script>
+</html>
